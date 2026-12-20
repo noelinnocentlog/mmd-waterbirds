@@ -1,0 +1,4 @@
+data/raw/
+features/
+__pycache__/
+.venv/
