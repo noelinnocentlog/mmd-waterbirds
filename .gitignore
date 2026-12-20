@@ -2,3 +2,5 @@ data/raw/
 features/
 __pycache__/
 .venv/
+features/*.npy
+data/waterbird_complete95_forest2water2/
